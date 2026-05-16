@@ -1,0 +1,15 @@
+joblib
+matplotlib
+numpy
+pandas
+Pillow
+scikit_learn
+scipy
+torch
+torchfile
+torchvision
+tqdm
+uda
+charset
+nibabel
+gurobipy
